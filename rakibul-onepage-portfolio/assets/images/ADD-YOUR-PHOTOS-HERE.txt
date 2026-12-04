@@ -1,9 +1,0 @@
-PHOTO FILES
-
-1) Hero portrait: save your photo as hero-photo.jpg in this folder.
-   The homepage automatically uses assets/images/hero-photo.jpg.
-2) Optional About-section photo: save it as about-photo.jpg in this folder.
-   If this file is absent, the extra photo area stays hidden.
-3) You can use .jpg, .jpeg, or .png, but if you change the extension,
-   also update the matching src path in index.html.
-4) Use clear, professional, well-lit images. Compress large photos before upload.
