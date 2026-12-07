@@ -1,0 +1,9 @@
+CV PDF
+
+Add your public CV PDF to this folder and name it exactly: cv.pdf
+The Download CV button already points to assets/documents/cv.pdf.
+If you choose a different filename, update the href on the Download CV
+button in index.html.
+
+Before publishing, check whether your CV should publicly show your phone,
+full residential address, references, signatures, or personal ID details.
